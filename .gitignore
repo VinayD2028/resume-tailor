@@ -1,0 +1,35 @@
+# ── Generated resume outputs (job-specific, not for public tracking) ─────────
+Vinay_Devabhaktuni_Resume_*.pdf
+Vinay_Devabhaktuni_Resume_*.md
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Secrets / environment ─────────────────────────────────────────────────────
+.env
+.env.*
+secrets.json
+*.key
+*.pem
+*.token
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
